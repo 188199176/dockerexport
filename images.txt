@@ -14,4 +14,4 @@
 
 #--platform=linux/amd64 snowdreamtech/frpc:latest
 
---platform=linux/amd64 linuxserver/qbittorrent:5.2.3
+--platform=linux/amd64 1panel-php-fpm:8.6.0
